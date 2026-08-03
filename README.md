@@ -5,10 +5,9 @@ Data Engineer with a background in data analytics, focused on building scalable 
 ## Tech Stack
 
 * **Languages:** Python (Pandas, Web Scraping), SQL
-* **Databases:** PostgreSQL, MongoDB
 * **Data Engineering & Orchestration:** ETL/ELT pipelines, n8n, Custom Python scripts
 * **Cloud & Infrastructure:** GCP (BigQuery, Cloud Storage), AWS (S3, EC2), Docker, Kubernetes, Git/GitLab
-* **Data Visualization:** Looker Studio, Metabase
+* **Data Visualization:** Looker Studio, PowerBI
 
 ## Currently Learning
 
