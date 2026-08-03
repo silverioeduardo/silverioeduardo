@@ -1,16 +1,20 @@
-## Hi there 👋
+## About Me
 
-<!--
-**silverioeduardo/silverioeduardo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Engineer with a background in data analytics, focused on building scalable ETL/ELT pipelines and optimizing data models. My daily work revolves around solving structural data problems, centralizing business logic in the database layer (SSOT), and ensuring downstream applications and dashboards consume clean, reliable, and fast data.
 
-Here are some ideas to get you started:
+## Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **Languages:** Python (Pandas, Web Scraping), SQL
+* **Databases:** PostgreSQL, MongoDB
+* **Data Engineering & Orchestration:** ETL/ELT pipelines, n8n, Custom Python scripts
+* **Cloud & Infrastructure:** GCP (BigQuery, Cloud Storage), AWS (S3, EC2), Docker, Kubernetes, Git/GitLab
+* **Data Visualization:** Looker Studio, Metabase
+
+## Currently Learning
+
+* Deepening practical knowledge in **Google Cloud Platform (GCP)** architecture.
+* Containerization and orchestration with **Docker** and **Kubernetes**.
+
+## Contact
+
+* **LinkedIn:** linkedin.com/in/eduardo-silverio
